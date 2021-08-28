@@ -10,6 +10,7 @@ Pendiente...
 | **Proyecto** | Tutorial Canciones ||
 |-|-|-|
 | **Grupo** | Grupo 32 (A-TEAM) |
+|-|-|-|
 | **Integrantes** | **Nombre** | **Rol** |
 || Anderson Luis Cáceres | Representante PO, Desarrollador | 
 || Félix Edilson Acero | Arquitecto, Desarrollador |
