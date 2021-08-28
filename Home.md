@@ -1,5 +1,6 @@
 Welcome to the MISW4201-202114-Grupo32 wiki!
 
 # Objetivo
-
-## Descripción 
+<<pendiente>>
+# Descripción 
+<<pendiente>>
