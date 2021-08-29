@@ -1,7 +1,7 @@
 # Objetivo
 Permitir el escalamiento de la aplicación. cumpliendo con los requerimientos del usuario, utilizando lenguajes de programación actuales y técnicas acordes con las exigencias establecidas brindando un software de calidad y funcional.
 # Descripción 
-Pendiente...
+El presente documento detalla la estrategia de arquitectura planteada por el equipo A-TEAM para la ejecución del proyecto de mejoramiento de la aplicación Iconic. Se describen los nuevos requerimientos de la nueva solución en detalle, así como el plan a seguir para su desarrollo. Se plantea la forma de llevar el control de las actividades a desarrollar en las próximas semanas.
 # Estructura del Documento 
 ## 1. Información del equipo de desarollo
 | **Proyecto** | Tutorial Canciones ||
