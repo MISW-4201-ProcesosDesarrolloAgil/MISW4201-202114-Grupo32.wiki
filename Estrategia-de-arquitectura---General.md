@@ -32,7 +32,7 @@ Este espacio se dejará para registrar los cambios que sufran el planteamiento i
 [Estimacion de velocidad.xlsx](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo32/files/7072639/Estimacion.de.velocidad.xlsx)
 
 # Identificacion de Riesgos
-[Identificacion de riestos.xlsx](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo32/files/7072644/Identificacion.de.riestos.xlsx)
+[Identificación de riesgos.xlsx](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo32/files/7072644/Identificacion.de.riestos.xlsx)
 
 # Backlog Jira
 
