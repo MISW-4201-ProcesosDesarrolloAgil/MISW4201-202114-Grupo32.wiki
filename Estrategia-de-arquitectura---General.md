@@ -1,5 +1,5 @@
 # Objetivo
-Pendiente...
+Permitir el escalamiento de la aplicación a desarrollar. utilizando técnicas de calidad y brindando un software de calidad y funcional.
 # Descripción 
 Pendiente...
 # Estructura del Documento 
@@ -25,3 +25,13 @@ Pendiente...
 ![](https://user-images.githubusercontent.com/78182559/131234001-990e97ae-860f-42b8-a9f4-2ad893cdf6b0.png)
 ## 6. Control de cambios
 
+# Estimación de velocidad
+
+[Estimacion de velocidad.xlsx](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo32/files/7072639/Estimacion.de.velocidad.xlsx)
+
+# Identificacion de Riesgos
+[Identificacion de riestos.xlsx](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo32/files/7072644/Identificacion.de.riestos.xlsx)
+
+# Backlog Jira
+
+[Backlog producto Jira](https://procesos-agiles-test.atlassian.net/jira/software/projects/ATGRUPO32/boards/24/backlog)
