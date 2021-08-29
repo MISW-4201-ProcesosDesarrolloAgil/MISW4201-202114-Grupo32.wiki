@@ -17,7 +17,7 @@ Pendiente...
 ## 2. Requerimientos
 ## 3. Planificación
 ## 5. Estategia de arquitectura
-### * Vista funcional
-- Identifica los grandes componentes del sistema. 
-- Asigna responsabilidades a dichos componentes. 
-- Identifica conectores fundamentales en la arquitectura. 
+### Vista funcional
+![](https://user-images.githubusercontent.com/78182559/131233919-98125dcb-7a5a-4f4b-8019-d880b62812bb.png)
+### Vista funcional
+![](https://user-images.githubusercontent.com/78182559/131233938-d53314c9-640b-4ea8-a0ad-5f4781b4ab40.png)
