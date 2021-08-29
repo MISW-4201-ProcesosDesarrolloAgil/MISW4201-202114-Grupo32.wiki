@@ -1,5 +1,5 @@
 # Objetivo
-Permitir el escalamiento de la aplicación a desarrollar. utilizando técnicas de calidad y brindando un software de calidad y funcional.
+Permitir el escalamiento de la aplicación. cumpliendo con los requerimientos del usuario, utilizando lenguajes de programación actuales y técnicas acordes con las exigencias establecidas brindando un software de calidad y funcional.
 # Descripción 
 Pendiente...
 # Estructura del Documento 
