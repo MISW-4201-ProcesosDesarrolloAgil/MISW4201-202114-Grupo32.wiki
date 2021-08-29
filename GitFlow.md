@@ -32,6 +32,6 @@
 
 |Acción   |Quien   |Cuándo   |Dónde   |
 |---|---|---|---|
-|Pull requet  |Desarrollador  |Funcionalidad terminada   |Dev   |
-|Pull requet  |Scrum Master |Se libere release   |realese   |
-|Pull requet  |Scrum Master |Se integre funcionalidades a master   |main   |
+|Pull request  |Desarrollador  |Funcionalidad terminada   |Dev   |
+|Pull request  |Scrum Master |Se libere release   |realese   |
+|Pull request  |Scrum Master |Se integre funcionalidades a master   |main   |
