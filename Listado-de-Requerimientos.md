@@ -1,6 +1,7 @@
 # Listado
 
-## 1. Información del equipo de desarollo
+## 1. Requerimientos Funcionales
+
 | **Proyecto** | Tutorial Canciones ||
 |-|-|-|
 | **Grupo** | Grupo 32 (A-TEAM) |
