@@ -7,37 +7,12 @@
 |AT-01|Crear footer.|Como usuario, quiero visualizar un footer donde se vea la información del Acerca de, una nota con el copyright y el año en que se hizo la última actualización.|
 |AT-02|Mejorar aspecto visual de la página.|Como usuario, quiero visualizar la aplicación con temática de los años “70s”, colores y formatos de letra representativos, para poder darle un estilo personalizado a la aplicación.|
 |AT-03|Compartir álbum.|Como usuario quiero compartir el álbum seleccionado actualmente con uno o múltiples usuarios, para enviar un álbum a una o varias personas.|
-|AT-04 
-
-|Recibir álbum(es). 
-
-|Como usuario quiero recibir un álbum que me haya sido compartido, para poder ver un álbum que me hayan compartido en mi sección de álbumes. 
-
-||AT-05 
-
-|Notificar cuando se recibe un álbum o canción compartida. 
-
-|Como usuario quiero notificar cuando se recibe un álbum o canción compartida para asegurar su recepción. 
-
-||AT-06 
-
-|Compartir canción. 
-
-|Como usuario quiero compartir la canción seleccionada actualmente con uno o múltiples usuarios, para enviar una canción a una o varias personas. 
-
-|AT-07 
-
-|Recibir canción(es). 
-
-|Como usuario registrado quiero ver las canciones que se me comparten para poder dar mi valoración y mi comentario. 
-
-||AT-08 
-
-|Comentar álbum. 
-
-|Como usuario registrado quiero poder comentar los álbumes para poder mi opinión acerca de los mismos. 
-
-||AT-09 
+|AT-04|Recibir álbum(es).|Como usuario quiero recibir un álbum que me haya sido compartido, para poder ver un álbum que me hayan compartido en mi sección de álbumes.|
+|AT-05|Notificar cuando se recibe un álbum o canción compartida.|Como usuario quiero notificar cuando se recibe un álbum o canción compartida para asegurar su recepción.|
+|AT-06|Compartir canción.|Como usuario quiero compartir la canción seleccionada actualmente con uno o múltiples usuarios, para enviar una canción a una o varias personas.|
+|AT-07|Recibir canción(es).|Como usuario registrado quiero ver las canciones que se me comparten para poder dar mi valoración y mi comentario.|
+|AT-08|Comentar álbum.|Como usuario registrado quiero poder comentar los álbumes para poder mi opinión acerca de los mismos.|
+|AT-09 
 
 |Comentar canción. 
 
