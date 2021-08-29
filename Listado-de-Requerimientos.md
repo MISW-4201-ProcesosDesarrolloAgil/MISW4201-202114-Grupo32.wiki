@@ -6,137 +6,131 @@
 |-|-|-|
 |AT-01|Crear footer.|Como usuario, quiero visualizar un footer donde se vea la información del Acerca de, una nota con el copyright y el año en que se hizo la última actualización.|
 |AT-02|Mejorar aspecto visual de la página.|Como usuario, quiero visualizar la aplicación con temática de los años “70s”, colores y formatos de letra representativos, para poder darle un estilo personalizado a la aplicación.|
+|AT-03|Compartir álbum.|Como usuario quiero compartir el álbum seleccionado actualmente con uno o múltiples usuarios, para enviar un álbum a una o varias personas.|
+|AT-04 
 
-AT-03 
+|Recibir álbum(es). 
 
-Compartir álbum. 
+|Como usuario quiero recibir un álbum que me haya sido compartido, para poder ver un álbum que me hayan compartido en mi sección de álbumes. 
 
-Como usuario quiero compartir el álbum seleccionado actualmente con uno o múltiples usuarios, para enviar un álbum a una o varias personas. 
+||AT-05 
 
-AT-04 
+|Notificar cuando se recibe un álbum o canción compartida. 
 
-Recibir álbum(es). 
+|Como usuario quiero notificar cuando se recibe un álbum o canción compartida para asegurar su recepción. 
 
-Como usuario quiero recibir un álbum que me haya sido compartido, para poder ver un álbum que me hayan compartido en mi sección de álbumes. 
+||AT-06 
 
-AT-05 
+|Compartir canción. 
 
-Notificar cuando se recibe un álbum o canción compartida. 
+|Como usuario quiero compartir la canción seleccionada actualmente con uno o múltiples usuarios, para enviar una canción a una o varias personas. 
 
-Como usuario quiero notificar cuando se recibe un álbum o canción compartida para asegurar su recepción. 
+|AT-07 
 
-AT-06 
+|Recibir canción(es). 
 
-Compartir canción. 
+|Como usuario registrado quiero ver las canciones que se me comparten para poder dar mi valoración y mi comentario. 
 
-Como usuario quiero compartir la canción seleccionada actualmente con uno o múltiples usuarios, para enviar una canción a una o varias personas. 
+||AT-08 
 
-AT-07 
+|Comentar álbum. 
 
-Recibir canción(es). 
+|Como usuario registrado quiero poder comentar los álbumes para poder mi opinión acerca de los mismos. 
 
-Como usuario registrado quiero ver las canciones que se me comparten para poder dar mi valoración y mi comentario. 
+||AT-09 
 
-AT-08 
+|Comentar canción. 
 
-Comentar álbum. 
+|Como usuario registrado quiero poder comentar las canciones para poder mi opinión acerca de las mismas. 
 
-Como usuario registrado quiero poder comentar los álbumes para poder mi opinión acerca de los mismos. 
+||AT-10 
 
-AT-09 
+|Responder a comentario. 
 
-Comentar canción. 
+|Como usuario registrado quiero poder responder a comentarios de álbumes y canciones para poder mi opinión acerca de estos. 
 
-Como usuario registrado quiero poder comentar las canciones para poder mi opinión acerca de las mismas. 
+||AT-11 
 
-AT-10 
+|Visualizar comentarios. 
 
-Responder a comentario. 
+|Como usuario registrado quiero poder ver los comentarios de albumes y canciones para visualizar los comentarios de los otros usuarios. 
 
-Como usuario registrado quiero poder responder a comentarios de álbumes y canciones para poder mi opinión acerca de estos. 
+||AT-12 
 
-AT-11 
+|Notificar comentario sobre canción compartida. 
 
-Visualizar comentarios. 
-
-Como usuario registrado quiero poder ver los comentarios de albumes y canciones para visualizar los comentarios de los otros usuarios. 
-
-AT-12 
-
-Notificar comentario sobre canción compartida. 
-
-Como usuario registrado quiero ser notificado de los comentarios en los álbumes y canciones que he compartido con otros usuarios para 
+|Como usuario registrado quiero ser notificado de los comentarios en los álbumes y canciones que he compartido con otros usuarios para 
 estar enterado y poder visualizarlo 
 
-AT-13 
+||AT-13 
 
-Notificar comentario sobre álbum compartido. 
+|Notificar comentario sobre álbum compartido. 
 
-Como usuario quisiera recibir una notificación sobre un comentario a un álbum compartido para conocer las reacciones que los demás usuarios tienen ante mis álbumes. 
+|Como usuario quisiera recibir una notificación sobre un comentario a un álbum compartido para conocer las reacciones que los demás usuarios tienen ante mis álbumes. 
 
-AT-14 
+||AT-14 
 
-Notificar respuesta a comentario. 
+|Notificar respuesta a comentario. 
 
-Como usuario quisiera recibir una notificación sobre una respuesta a uno de mis comentarios para conocer las reacciones de los demás usuarios ante mis comentarios. 
+|Como usuario quisiera recibir una notificación sobre una respuesta a uno de mis comentarios para conocer las reacciones de los demás usuarios ante mis comentarios. 
 
-AT-15 
+||AT-15 
 
-Calificar comentario. 
+|Calificar comentario. 
 
-Como usuario, quisiera calificar los comentarios de los otros usuarios para que los demás usuarios conozcan sobre percepción que tengo respecto a lo que comenta. 
+|Como usuario, quisiera calificar los comentarios de los otros usuarios para que los demás usuarios conozcan sobre percepción que tengo respecto a lo que comenta. 
 
-AT-16 
+||AT-16 
 
-Visualizar calificación en comentario. 
+|Visualizar calificación en comentario. 
 
-Como usuario quisiera visualizar la calificación promedio de los comentarios para conocer la opinión en general de los usuarios respecto a los comentarios. 
+|Como usuario quisiera visualizar la calificación promedio de los comentarios para conocer la opinión en general de los usuarios respecto a los comentarios. 
 
-AT-17 
+||AT-17 
 
-Visualizar calificación en usuario. 
+|Visualizar calificación en usuario. 
 
-Como usuario quisiera visualizar la calificación promedio sobre mis comentarios, para conocer la percepción en general que los otros usuarios tienen sobre lo que comento. 
+|Como usuario quisiera visualizar la calificación promedio sobre mis comentarios, para conocer la percepción en general que los otros usuarios tienen sobre lo que comento. 
 
-AT-18 
+||AT-18 
 
-Marcar canción favorita. 
+|Marcar canción favorita. 
 
-Como usuario quisiera marcar una canción como favorita para que los demás usuarios sobre la aplicación conozcan más sobre mis gustos. 
+|Como usuario quisiera marcar una canción como favorita para que los demás usuarios sobre la aplicación conozcan más sobre mis gustos. 
 
-AT-19 
+||AT-19 
 
-Visualizar listado de canciones personales favoritas. 
+|Visualizar listado de canciones personales favoritas. 
 
-Como usuario registrado quiero ver el listado de mis canciones favoritas ordenadas por mi calificación para así visualizar mis preferencias. 
+|Como usuario registrado quiero ver el listado de mis canciones favoritas ordenadas por mi calificación para así visualizar mis preferencias. 
 
-AT-20 
+||AT-20 
 
-Visualizar listado de canciones general ordenado por calificación 
+|Visualizar listado de canciones general ordenado por calificación 
 
-Cómo usuario quiero ver el listado general de canciones, ordenadas por calificación, para apreciar las canciones favoritas de todos. 
+|Cómo usuario quiero ver el listado general de canciones, ordenadas por calificación, para apreciar las canciones favoritas de todos. 
 
-AT-21 
+||AT-21 
 
-Filtrar álbumes personales. 
+|Filtrar álbumes personales. 
 
-Como usuario quiero filtrar mis álbumes personales para poder ver los que son de mi interés. 
+|Como usuario quiero filtrar mis álbumes personales para poder ver los que son de mi interés. 
 
-AT-22 
+||AT-22 
 
-Filtrar canciones personales. 
+|Filtrar canciones personales. 
 
-Cómo usuario quiero filtrar mis canciones personales para visualizar las que son de mi interés. 
+|Cómo usuario quiero filtrar mis canciones personales para visualizar las que son de mi interés. 
 
-AT-25 
+||AT-25 
 
-Mejorar aspecto visual del Login 
+|Mejorar aspecto visual del Login 
 
-Como usuario quiero ver un login acorde a los colores definidos de la aplicación, distribuida en dos secciones, para poder dar una imagen llamativa a los usuarios. 
+|Como usuario quiero ver un login acorde a los colores definidos de la aplicación, distribuida en dos secciones, para poder dar una imagen llamativa a los usuarios. 
 
-AT-26 
+||AT-26 
 
-Visualizar notificaciones 
+|Visualizar notificaciones 
 
-Como usuario, quisiera poder visualizar mis notificaciones para estar atento a lo que ocurra en la plataforma. 
+|Como usuario, quisiera poder visualizar mis notificaciones para estar atento a lo que ocurra en la plataforma.| 
 
