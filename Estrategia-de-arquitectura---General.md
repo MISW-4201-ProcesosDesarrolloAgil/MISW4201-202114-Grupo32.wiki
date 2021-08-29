@@ -12,8 +12,8 @@ El presente documento detalla la estrategia de arquitectura planteada por el equ
 |2| Félix Edilson Acero | Arquitecto, Desarrollador |
 |3| Miguel Angel Niño | Scrum Master. Desarrrollador |
 |4| Luis Alfredo Leon | Backend. Desarrollador|
-## 2. Requerimientos
-## 3. Planificación
+## 3. Requerimientos
+## 4. Planificación
 [User Story Map](User-Story-Map)
 ## 5. Estategia de arquitectura
 ### Vista funcional:
