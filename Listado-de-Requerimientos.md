@@ -22,37 +22,10 @@
 |AT-16|Visualizar calificación en comentario.|Como usuario quisiera visualizar la calificación promedio de los comentarios para conocer la opinión en general de los usuarios respecto a los comentarios.|
 |AT-17|Visualizar calificación en usuario.|Como usuario quisiera visualizar la calificación promedio sobre mis comentarios, para conocer la percepción en general que los otros usuarios tienen sobre lo que comento.|
 |AT-18|Marcar canción favorita.|Como usuario quisiera marcar una canción como favorita para que los demás usuarios sobre la aplicación conozcan más sobre mis gustos.|
-|AT-19|Visualizar listado de canciones personales favoritas. 
-
-|Como usuario registrado quiero ver el listado de mis canciones favoritas ordenadas por mi calificación para así visualizar mis preferencias. 
-
-||AT-20 
-
-|Visualizar listado de canciones general ordenado por calificación 
-
-|Cómo usuario quiero ver el listado general de canciones, ordenadas por calificación, para apreciar las canciones favoritas de todos. 
-
-||AT-21 
-
-|Filtrar álbumes personales. 
-
-|Como usuario quiero filtrar mis álbumes personales para poder ver los que son de mi interés. 
-
-||AT-22 
-
-|Filtrar canciones personales. 
-
-|Cómo usuario quiero filtrar mis canciones personales para visualizar las que son de mi interés. 
-
-||AT-25 
-
-|Mejorar aspecto visual del Login 
-
-|Como usuario quiero ver un login acorde a los colores definidos de la aplicación, distribuida en dos secciones, para poder dar una imagen llamativa a los usuarios. 
-
-||AT-26 
-
-|Visualizar notificaciones 
-
-|Como usuario, quisiera poder visualizar mis notificaciones para estar atento a lo que ocurra en la plataforma.| 
+|AT-19|Visualizar listado de canciones personales favoritas.|Como usuario registrado quiero ver el listado de mis canciones favoritas ordenadas por mi calificación para así visualizar mis preferencias.|
+|AT-20|Visualizar listado de canciones general ordenado por calificación|Cómo usuario quiero ver el listado general de canciones, ordenadas por calificación, para apreciar las canciones favoritas de todos.|
+|AT-21|Filtrar álbumes personales.|Como usuario quiero filtrar mis álbumes personales para poder ver los que son de mi interés.|
+|AT-22|Filtrar canciones personales.|Cómo usuario quiero filtrar mis canciones personales para visualizar las que son de mi interés.|
+|AT-25|Mejorar aspecto visual del Login|Como usuario quiero ver un login acorde a los colores definidos de la aplicación, distribuida en dos secciones, para poder dar una imagen llamativa a los usuarios.|
+|AT-26|Visualizar notificaciones|Como usuario, quisiera poder visualizar mis notificaciones para estar atento a lo que ocurra en la plataforma.| 
 
