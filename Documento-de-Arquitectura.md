@@ -8,10 +8,10 @@ Pendiente...
 |-|-|-|
 | **Grupo** | Grupo 32 (A-TEAM) |
 | **Integrantes** | **Nombre** | **Rol** |
-|| Anderson Luis Cáceres | Representante PO, Desarrollador | 
-|| Félix Edilson Acero | Arquitecto, Desarrollador |
-|| Miguel Angel Niño | Scrum Master. Desarrrollador |
-|| Luis Alfredo Leon | Backend. Desarrollador|
+|1| Anderson Luis Cáceres | Representante PO, Desarrollador | 
+|2| Félix Edilson Acero | Arquitecto, Desarrollador |
+|3| Miguel Angel Niño | Scrum Master. Desarrrollador |
+|4| Luis Alfredo Leon | Backend. Desarrollador|
 ## 2. Requerimientos
 ## 3. Planificación
 ## 5. Estategia de arquitectura
