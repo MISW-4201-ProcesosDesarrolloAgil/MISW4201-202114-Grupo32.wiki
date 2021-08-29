@@ -12,6 +12,26 @@ El presente documento detalla la estrategia de arquitectura planteada por el equ
 |2| Félix Edilson Acero | Arquitecto, Desarrollador |
 |3| Miguel Angel Niño | Scrum Master. Desarrrollador |
 |4| Luis Alfredo Leon | Backend. Desarrollador|
+## 2. Contexto del problema.
+Ionic es una aplicación para organizar y buscar música de forma fácil y rápida. 
+Existe una versión inicial de la aplicación con algunas funcionalidades básicas: 
+-Crear usuario 
+-Crear álbumes 
+-Crear canciones 
+-Asociar una canción a un álbum 
+  
+Se desea optimizar diferentes funcionalidades de Ionic para crear un MVP que permita atraer posibles inversionistas, se plantan las siguientes funcionalidades: 
+  
+-Optimizar la experiencia de usuario 
+-Compartir álbumes y canciones con amigos 
+-Comentar álbumes y canciones 
+-Notificar sobre un comentario recibido 
+-Calificar comentarios, canciones o álbumes 
+-Seleccionar canciones favoritas 
+-Buscar álbumes o canciones por algún parámetro 
+  
+Se desea realizar las mejoras de la aplicación generando una arquitectura con requerimientos y tiempos de entrega validados por el cliente. 
+
 ## 3. Requerimientos
 ## 4. Planificación
 [User Story Map](User-Story-Map)
