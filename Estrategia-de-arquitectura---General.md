@@ -23,5 +23,5 @@ Pendiente...
 Pendiente...
 ### Vista de despliegue: 
 ![](https://user-images.githubusercontent.com/78182559/131234001-990e97ae-860f-42b8-a9f4-2ad893cdf6b0.png)
-### 6. Control de cambios
+## 6. Control de cambios
 
