@@ -2,7 +2,7 @@
 
 ## 1. Requerimientos Funcionales
 
-| **Proyecto** | Tutorial Canciones ||
+| **Código** | Tutorial Canciones ||
 |-|-|-|
 | **Grupo** | Grupo 32 (A-TEAM) |
 | **Integrantes** | **Nombre** | **Rol** |
