@@ -1,4 +1,4 @@
-# Listado
+# Requerimientos (Historias de Usuario)
 
 ## 1. Requerimientos Funcionales
 
