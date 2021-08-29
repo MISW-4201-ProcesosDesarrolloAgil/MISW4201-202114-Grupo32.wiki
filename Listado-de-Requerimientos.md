@@ -12,70 +12,17 @@
 |AT-06|Compartir canción.|Como usuario quiero compartir la canción seleccionada actualmente con uno o múltiples usuarios, para enviar una canción a una o varias personas.|
 |AT-07|Recibir canción(es).|Como usuario registrado quiero ver las canciones que se me comparten para poder dar mi valoración y mi comentario.|
 |AT-08|Comentar álbum.|Como usuario registrado quiero poder comentar los álbumes para poder mi opinión acerca de los mismos.|
-|AT-09 
-
-|Comentar canción. 
-
-|Como usuario registrado quiero poder comentar las canciones para poder mi opinión acerca de las mismas. 
-
-||AT-10 
-
-|Responder a comentario. 
-
-|Como usuario registrado quiero poder responder a comentarios de álbumes y canciones para poder mi opinión acerca de estos. 
-
-||AT-11 
-
-|Visualizar comentarios. 
-
-|Como usuario registrado quiero poder ver los comentarios de albumes y canciones para visualizar los comentarios de los otros usuarios. 
-
-||AT-12 
-
-|Notificar comentario sobre canción compartida. 
-
-|Como usuario registrado quiero ser notificado de los comentarios en los álbumes y canciones que he compartido con otros usuarios para 
-estar enterado y poder visualizarlo 
-
-||AT-13 
-
-|Notificar comentario sobre álbum compartido. 
-
-|Como usuario quisiera recibir una notificación sobre un comentario a un álbum compartido para conocer las reacciones que los demás usuarios tienen ante mis álbumes. 
-
-||AT-14 
-
-|Notificar respuesta a comentario. 
-
-|Como usuario quisiera recibir una notificación sobre una respuesta a uno de mis comentarios para conocer las reacciones de los demás usuarios ante mis comentarios. 
-
-||AT-15 
-
-|Calificar comentario. 
-
-|Como usuario, quisiera calificar los comentarios de los otros usuarios para que los demás usuarios conozcan sobre percepción que tengo respecto a lo que comenta. 
-
-||AT-16 
-
-|Visualizar calificación en comentario. 
-
-|Como usuario quisiera visualizar la calificación promedio de los comentarios para conocer la opinión en general de los usuarios respecto a los comentarios. 
-
-||AT-17 
-
-|Visualizar calificación en usuario. 
-
-|Como usuario quisiera visualizar la calificación promedio sobre mis comentarios, para conocer la percepción en general que los otros usuarios tienen sobre lo que comento. 
-
-||AT-18 
-
-|Marcar canción favorita. 
-
-|Como usuario quisiera marcar una canción como favorita para que los demás usuarios sobre la aplicación conozcan más sobre mis gustos. 
-
-||AT-19 
-
-|Visualizar listado de canciones personales favoritas. 
+|AT-09|Comentar canción.|Como usuario registrado quiero poder comentar las canciones para poder mi opinión acerca de las mismas.|
+|AT-10|Responder a comentario.|Como usuario registrado quiero poder responder a comentarios de álbumes y canciones para poder mi opinión acerca de estos.|
+|AT-11|Visualizar comentarios.|Como usuario registrado quiero poder ver los comentarios de albumes y canciones para visualizar los comentarios de los otros usuarios.|
+|AT-12|Notificar comentario sobre canción compartida.|Como usuario registrado quiero ser notificado de los comentarios en los álbumes y canciones que he compartido con otros usuarios para estar enterado y poder visualizarlo|
+|AT-13|Notificar comentario sobre álbum compartido.|Como usuario quisiera recibir una notificación sobre un comentario a un álbum compartido para conocer las reacciones que los demás usuarios tienen ante mis álbumes.|
+|AT-14|Notificar respuesta a comentario.|Como usuario quisiera recibir una notificación sobre una respuesta a uno de mis comentarios para conocer las reacciones de los demás usuarios ante mis comentarios.|
+|AT-15|Calificar comentario.|Como usuario, quisiera calificar los comentarios de los otros usuarios para que los demás usuarios conozcan sobre percepción que tengo respecto a lo que comenta.|
+|AT-16|Visualizar calificación en comentario.|Como usuario quisiera visualizar la calificación promedio de los comentarios para conocer la opinión en general de los usuarios respecto a los comentarios.|
+|AT-17|Visualizar calificación en usuario.|Como usuario quisiera visualizar la calificación promedio sobre mis comentarios, para conocer la percepción en general que los otros usuarios tienen sobre lo que comento.|
+|AT-18|Marcar canción favorita.|Como usuario quisiera marcar una canción como favorita para que los demás usuarios sobre la aplicación conozcan más sobre mis gustos.|
+|AT-19|Visualizar listado de canciones personales favoritas. 
 
 |Como usuario registrado quiero ver el listado de mis canciones favoritas ordenadas por mi calificación para así visualizar mis preferencias. 
 
