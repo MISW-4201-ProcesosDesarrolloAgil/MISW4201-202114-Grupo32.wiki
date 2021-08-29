@@ -14,6 +14,7 @@ Pendiente...
 |4| Luis Alfredo Leon | Backend. Desarrollador|
 ## 2. Requerimientos
 ## 3. Planificación
+[User Story Map](User-Story-Map)
 ## 5. Estategia de arquitectura
 ### Vista funcional:
 ![](https://user-images.githubusercontent.com/78182559/131233919-98125dcb-7a5a-4f4b-8019-d880b62812bb.png)
