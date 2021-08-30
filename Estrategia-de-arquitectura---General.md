@@ -85,3 +85,7 @@ Este espacio se dejará para registrar los cambios que sufran el planteamiento i
 # Backlog Jira
 
 [Backlog producto Jira](https://procesos-agiles-test.atlassian.net/jira/software/projects/ATGRUPO32/boards/24/backlog)
+
+# Grabacion Planning Poker
+
+[Plannig Poker](https://drive.google.com/drive/folders/1V1aoo9RZ2PF-Glfk_eCErfnRf1HlRIX7?usp=sharing)
