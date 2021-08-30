@@ -1,7 +1,5 @@
 # Requerimientos (Historias de Usuario)
 
-## 1. Requerimientos Funcionales
-
 | **Código** | Nombre | Descripción |
 |-|-|-|
 |AT-01|Crear footer.|Como usuario, quiero visualizar un footer donde se vea la información del Acerca de, una nota con el copyright y el año en que se hizo la última actualización.|
