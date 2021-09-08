@@ -64,12 +64,12 @@ Se desea realizar las mejoras de la aplicación generando una arquitectura con r
 ## 4. Planificación
 [User Story Map](User-Story-Map)
 ## 5. Estategia de arquitectura
-### Vista funcional:
+### Vista de Contexto:
+Pendiente...
+### Vista Informacion:
 ![](https://user-images.githubusercontent.com/78182559/131233919-98125dcb-7a5a-4f4b-8019-d880b62812bb.png)
 ### Vista funcional:
 ![](https://user-images.githubusercontent.com/78182559/131233938-d53314c9-640b-4ea8-a0ad-5f4781b4ab40.png)
-### Vista de información:
-Pendiente...
 ### Vista de despliegue: 
 ![](https://user-images.githubusercontent.com/78182559/131234001-990e97ae-860f-42b8-a9f4-2ad893cdf6b0.png)
 ## 6. Control de cambios
