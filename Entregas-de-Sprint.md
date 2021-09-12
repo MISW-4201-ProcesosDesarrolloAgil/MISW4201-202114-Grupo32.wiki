@@ -7,6 +7,6 @@
 ### Retrospectiva estrella Sprint 1. Grupo A-Team:
 ![image](https://user-images.githubusercontent.com/78182559/133001539-8cdb985c-1599-4f4f-b503-115bc0ea8b44.png)
 
-### Compromisos Sprint 1. Grupo A-Team:
+### Compromisos y acciones de mejora Sprint 1. Grupo A-Team:
 ![image](https://user-images.githubusercontent.com/78182559/133001539-8cdb985c-1599-4f4f-b503-115bc0ea8b44.png)
 [Link a documento detallado](https://miro.com/app/board/o9J_lxD2BSY=/)
