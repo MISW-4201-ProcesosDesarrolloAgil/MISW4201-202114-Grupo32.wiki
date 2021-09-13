@@ -13,3 +13,10 @@ El informe detallado asociada al calculo del gráfico y los tiempos reales de la
 <img width="1107" alt="Captura de Pantalla 2021-09-12 a la(s) 22 23 47" src="https://user-images.githubusercontent.com/16827272/133019485-e211558c-2b92-4020-8f2f-c20f2525f8d0.png">
 
 [Link a documento detallado](https://miro.com/app/board/o9J_lxD2BSY=/)
+
+
+### 4. Presentación de Sprint 1:
+
+[Video de la presentación](https://drive.google.com/drive/folders/1__cxsXPoM7Dde29u4wMKKrzbLd2K7olQ?usp=sharing)
+
+
