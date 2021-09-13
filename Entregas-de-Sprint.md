@@ -10,5 +10,6 @@ El informe detallado asociada al calculo del gráfico y los tiempos reales de la
 
 
 ### 3. Compromisos y acciones de mejora Sprint 1. Grupo A-Team:
-![image](https://user-images.githubusercontent.com/78182559/133001539-8cdb985c-1599-4f4f-b503-115bc0ea8b44.png)
+<img width="1107" alt="Captura de Pantalla 2021-09-12 a la(s) 22 23 47" src="https://user-images.githubusercontent.com/16827272/133019485-e211558c-2b92-4020-8f2f-c20f2525f8d0.png">
+
 [Link a documento detallado](https://miro.com/app/board/o9J_lxD2BSY=/)
