@@ -17,6 +17,9 @@ El informe detallado asociada al calculo del gráfico y los tiempos reales de la
 
 ### 4. Presentación de Sprint 1:
 
-[Video de la presentación](https://drive.google.com/drive/folders/1__cxsXPoM7Dde29u4wMKKrzbLd2K7olQ?usp=sharing)
+[Diapositivas y resumen de la entrega al PO](https://uniandes-my.sharepoint.com/:p:/r/personal/al_caceres_uniandes_edu_co/_layouts/15/guestaccess.aspx?e=4%3AwN1Yqy&at=9&share=EYS5d2NihpxEt0G8udqsIi0BAAJcm1_jqmHcHlVilYsSew)
+
+
+[Video de la presentación al PO](https://drive.google.com/drive/folders/1__cxsXPoM7Dde29u4wMKKrzbLd2K7olQ?usp=sharing)
 
 
