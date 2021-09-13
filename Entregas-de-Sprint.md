@@ -6,7 +6,8 @@ El informe detallado asociada al calculo del gráfico y los tiempos reales de la
 
 
 ### 2. Retrospectiva estrella Sprint 1. Grupo A-Team:
-![image](https://user-images.githubusercontent.com/78182559/133001539-8cdb985c-1599-4f4f-b503-115bc0ea8b44.png)
+<img width="1138" alt="Captura de Pantalla 2021-09-12 a la(s) 22 23 36" src="https://user-images.githubusercontent.com/16827272/133019375-8ed6dea3-0037-4e76-b1b6-30aa9d04a5c5.png">
+
 
 ### 3. Compromisos y acciones de mejora Sprint 1. Grupo A-Team:
 ![image](https://user-images.githubusercontent.com/78182559/133001539-8cdb985c-1599-4f4f-b503-115bc0ea8b44.png)
