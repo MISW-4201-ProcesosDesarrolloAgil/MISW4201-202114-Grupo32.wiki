@@ -1,7 +1,8 @@
 # Sprint 1
+La presentacion correspondiente a la entrega del Sprint 1 la podrá encontrar en el siguiente [link](https://uniandes-my.sharepoint.com/:p:/g/personal/al_caceres_uniandes_edu_co/EYS5d2NihpxEt0G8udqsIi0BazDSWSDyeX_PbM4k0KvpJQ?e=2rA32D).
 ### 1. Burndown Chart e información tiempos de actividades en Sprint:
 ![image](https://user-images.githubusercontent.com/78182559/133001539-8cdb985c-1599-4f4f-b503-115bc0ea8b44.png)
-[Link a documento detallado](https://uniandes-my.sharepoint.com/:x:/g/personal/al_caceres_uniandes_edu_co/EZ-TKT37M0NNr72RpKnf2gEB-PXBJaJdMRjCp5TYvYUAKw?e=G6RnFJ)
+El informe detallado asociada al calculo del gráfico y los tiempos reales de las actividades programadas los podrá encontrar en este [link](https://uniandes-my.sharepoint.com/:x:/g/personal/al_caceres_uniandes_edu_co/EZ-TKT37M0NNr72RpKnf2gEB-PXBJaJdMRjCp5TYvYUAKw?e=G6RnFJ).
 
 
 ### 2. Retrospectiva estrella Sprint 1. Grupo A-Team:
