@@ -7,3 +7,4 @@ Nota: Solo se podrá acceder a los videos mediante un correo de uniandes.
 ### [Daily meeting 4](https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EdMoMeRuDChGotATRieynUUBTM9oV9LsWjGQA7BzhiOZdw?e=MpOFM4)
 # Sprint 2:
 ### [Daily meeting 1](https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/ETePt7MZQ2BAvLPt9vqaVugB2dgw-55E37luXf-K4EmxEg?e=Ge2j9m)
+### [Daily meeting 2](https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EbVMDTOi5EhHqrYzghxLSUcBhhgmtjYWpHZgv1dBSxZOGw?e=5m6IPU)
