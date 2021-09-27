@@ -1,5 +1,9 @@
 # Presentacion de Sprint
 [Link a presentacion](https://uniandes-my.sharepoint.com/:p:/r/personal/al_caceres_uniandes_edu_co/_layouts/15/guestaccess.aspx?e=4%3AwN1Yqy&at=9&share=EYS5d2NihpxEt0G8udqsIi0BAAJcm1_jqmHcHlVilYsSew)
+### Despliegue de front-end en Heroku: 
+[https://iconic-test1.herokuapp.com](https://iconic-test1.herokuapp.com/)
+### Despliegue de back-end en Heroku: 
+[https://ionic-phyton32.herokuapp.com](https://ionic-phyton32.herokuapp.com/)
 
 # Calculo de Velocidad
 Video de cálculo [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/ETYaXDIM2KpBvLzrHhV9bp0BBBKBzgnwGssxDrbgMEX2gA?e=dNjqww)
