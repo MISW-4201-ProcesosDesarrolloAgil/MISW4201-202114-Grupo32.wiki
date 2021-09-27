@@ -1,3 +1,6 @@
+# Presentacion de Sprint
+[Link a presentacion](https://uniandes-my.sharepoint.com/:p:/r/personal/al_caceres_uniandes_edu_co/_layouts/15/guestaccess.aspx?e=4%3AwN1Yqy&at=9&share=EYS5d2NihpxEt0G8udqsIi0BAAJcm1_jqmHcHlVilYsSew)
+
 # Calculo de Velocidad
 Video de cálculo [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/ETYaXDIM2KpBvLzrHhV9bp0BBBKBzgnwGssxDrbgMEX2gA?e=dNjqww)
 
@@ -13,9 +16,6 @@ El trabajo realizado durante el sprint 2 se lleva a cabo principalmente los fine
 
 # Informe detallado
 [Informe detallado](https://procesos-agiles-test.atlassian.net/jira/software/projects/ATGRUPO32/boards/24/reports)
-
-# Presentacion de Sprint
-[Link a presentacion](https://uniandes-my.sharepoint.com/:p:/r/personal/al_caceres_uniandes_edu_co/_layouts/15/guestaccess.aspx?e=4%3AwN1Yqy&at=9&share=EYS5d2NihpxEt0G8udqsIi0BAAJcm1_jqmHcHlVilYsSew)
 
 # Retrospectiva
 ![Captura de Pantalla 2021-09-26 a la(s) 21 44 41](https://user-images.githubusercontent.com/16827272/134838155-a0116175-5bbf-4c43-a0f6-1ecb61425c78.png)
