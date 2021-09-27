@@ -6,3 +6,6 @@ Documento de estimación de velocidad [Estimacion.de.velocidad Sprint 2.xlsx](ht
 # Burndown Chart:
 ![image](https://user-images.githubusercontent.com/78182559/134829352-12d2e170-d2af-406e-aa3f-64c14a9034ff.png)
 [Link en Jira](https://procesos-agiles-test.atlassian.net/jira/software/projects/ATGRUPO32/boards/24/reports/burndown)
+
+# Análisis Burndown Chart
+El trabajo realizado durante el sprint 2 se lleva a cabo principalmente los fines de semana, por tanto, la espera del inicio del esprint, se debio a no haber realizado el nuevo calculo de la velocidad entre semana. Esta misma situacion se ve reflejada en el cierre de las actividades solamente en fechas espeficicas en vez de tener un flujo continuo.
