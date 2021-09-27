@@ -13,3 +13,6 @@ El trabajo realizado durante el sprint 2 se lleva a cabo principalmente los fine
 
 # Informe detallado
 [Informe detallado](https://procesos-agiles-test.atlassian.net/jira/software/projects/ATGRUPO32/boards/24/reports)
+
+# Enlace Retrospectiva
+[Retrospectiva](https://miro.com/app/board/o9J_lu-zEj4=/)
