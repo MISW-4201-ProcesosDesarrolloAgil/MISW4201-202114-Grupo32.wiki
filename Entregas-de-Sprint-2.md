@@ -3,4 +3,6 @@ Video de cálculo [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/al_c
 
 Documento de estimación de velocidad [Estimacion.de.velocidad Sprint 2.xlsx](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo32/files/7190107/Estimacion.de.velocidad.Sprint.2.xlsx)
 
-
+# Burndown Chart:
+![image](https://user-images.githubusercontent.com/78182559/134829352-12d2e170-d2af-406e-aa3f-64c14a9034ff.png)
+[Link en Jira](https://procesos-agiles-test.atlassian.net/jira/software/projects/ATGRUPO32/boards/24/reports/burndown)
