@@ -18,3 +18,6 @@ El trabajo realizado durante el sprint 2 se lleva a cabo principalmente los fine
 [Presentacion Retrospectiva](https://uniandes-my.sharepoint.com/:p:/r/personal/al_caceres_uniandes_edu_co/_layouts/15/guestaccess.aspx?e=4%3AwN1Yqy&at=9&share=EYS5d2NihpxEt0G8udqsIi0BAAJcm1_jqmHcHlVilYsSew)
 
 [Retrospectiva](https://miro.com/app/board/o9J_lu-zEj4=/)
+
+# Smells identificados y corregidos:
+[Presentacion de smells](https://uniandes-my.sharepoint.com/:p:/g/personal/al_caceres_uniandes_edu_co/EbKyxC9EkrpDusWEGx4-_egBC0MNH-IAsrvBLJ9LFeeTxg?e=OH6JDR)
